@@ -1,0 +1,3 @@
+Cargo type,Category,Cargo mass (tonnes),Cargo sensitivity,Maximum acceptable roll (degrees),Maximum acceptable pitch (degrees),Maximum vertical acceleration (m/s2),Maximum horizontal acceleration (m/s2),Maximum wave height threshold (metres)
+Coal,Dry bulk cargo,30000,Medium,10,5,0.5,0.3,4
+Wheat,Grain bulk cargo,30000,High,8,4,0.4,0.25,3

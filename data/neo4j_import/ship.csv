@@ -1,0 +1,21 @@
+﻿Parameter,Value,Unit;value
+Vessel name,MV Atlantic Trader,-;mv atlantic trader
+Vessel type,Handysize Bulk Carrier,-;handysize bulk carrier
+"Deadweight,""32,000"",tonnes";"""32,000"""
+"Design deadweight,""30,000"",tonnes";"""30,000"""
+Length overall,180,m;180
+Length between perpendiculars,174,m;174
+Beam,28,m;28
+Design draft,9.3,m;9.3
+Scantling draft,9.8,m;9.8
+"Cargo hold capacity,""42,000"",m³";"""42,000"""
+"Main engine power,""6,050"",kW";"""6,050"""
+Design speed,14,knots;14
+Fuel consumption,20.9,tonnes/day;20.9
+"Cruising range,""21,500"",NM";"""21,500"""
+Auxiliary generators,3,units;3
+Generator power,680 each,kW;680 each
+"HFO capacity,""1,500"",m³";"""1,500"""
+MDO capacity,200,m³;200
+Freshwater capacity,200,m³;200
+Crew complement,23,persons;23

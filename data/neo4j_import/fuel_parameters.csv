@@ -1,0 +1,6 @@
+parameter,unit,value,parameterId
+Fuel price,USD/tonne,847.5,FUEL_PRICE
+Fuel consumption,tonnes/hour,0.75,FUEL_CONSUMPTION
+CO2 emission factor,tonnes CO2/tonne fuel,3.151,CO2_EMISSION_FACTOR
+Fuel sulphur content,%,0.5,FUEL_SULPHUR_CONTENT
+Fuel type,VLSFO,VLSFO,FUEL_TYPE
